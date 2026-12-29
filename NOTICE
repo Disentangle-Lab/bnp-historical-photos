@@ -1,0 +1,15 @@
+BNP Historical Newspaper Photos (Peru)
+Copyright 2026 Disentangle Lab — Maria Contreras
+
+This product includes software developed at Disentangle Lab
+(https://github.com/Disentangle-Lab/bnp-historical-photos)
+licensed under the Apache License, Version 2.0.
+
+The ONNX photo detection inference and archival guardrails in
+`src/bnp_photos/detector.py` are adapted from
+`small-models-for-glam/historic-newspaper-photo-detector-rfdetr`
+by Daniel van Strien (Apache License, Version 2.0).
+
+Source historical periodical scans are provided by the
+Biblioteca Nacional del Perú (BNP Digital) under Public Domain Mark 1.0
+(https://creativecommons.org/publicdomain/mark/1.0/deed.es).

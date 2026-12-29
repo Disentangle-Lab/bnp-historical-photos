@@ -1,6 +1,6 @@
 [project]
 name = "bnp-historical-photos"
-version = "0.1.0"
+version = "0.2.0"
 description = "Pipeline para extraer fotografías históricas de prensa de la Biblioteca Nacional del Perú (BNP) usando RF-DETR (Apache-2.0) y exportar datasets a Hugging Face."
 readme = "README.md"
 license = { text = "Apache-2.0" }
