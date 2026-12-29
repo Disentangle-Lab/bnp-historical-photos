@@ -1,0 +1,9 @@
+category,Recall@5,Recall@10,nDCG@10,n_queries
+Arquitectura,0.5884,0.7543,0.7539,13
+Deportes,0.8104,0.9792,0.9065,8
+Escenas complejas,0.4567,0.6733,0.5706,10
+Eventos históricos,0.3767,0.5556,0.56,15
+Personas,0.3266,0.5591,0.6219,13
+Transporte,0.8369,0.9393,0.7616,8
+Vestimenta,0.4295,0.5897,0.5081,13
+Vida cotidiana,0.45,0.6458,0.5795,8

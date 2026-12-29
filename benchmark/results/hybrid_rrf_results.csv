@@ -1,0 +1,7 @@
+system,Recall@5,Recall@10,nDCG@10,n_queries
+Dense only ES (Jina CLIP v2),0.5216,0.6714,0.6536,88
+OCR + Caption BM25 only (ES),0.1002,0.1571,0.1346,88
+"Hybrid RRF (Jina CLIP v2, w_ocr=0.05, w_meta=0.05)",0.5054,0.6855,0.6429,88
+"Hybrid RRF (Jina CLIP v2, w_ocr=0.1, w_meta=0.05)",0.4895,0.6817,0.6241,88
+"Hybrid RRF (Jina CLIP v2, w_ocr=0.2, w_meta=0.05)",0.4827,0.6626,0.5928,88
+"Hybrid RRF (Jina CLIP v2, w_ocr=0.35, w_meta=0.05)",0.3957,0.6321,0.5367,88

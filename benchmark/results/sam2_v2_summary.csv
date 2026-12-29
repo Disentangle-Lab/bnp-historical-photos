@@ -1,0 +1,10 @@
+photo_id,curation_label,layout_tags,sam2_best_iou,scales_saved,angle_deg,fill_ratio,status
+1000019815-0004_p0038_photo03,keep,"overlapping_photo,rotated_photo",0.861,3,-25.18,0.876,rectified
+1000019815-0004_p0038_photo05,keep,"overlapping_photo,rotated_photo",0.62,3,-36.12,0.894,rectified
+1000019815-0004_p0074_photo04,keep,rotated_photo,0.71,0,12.53,0.928,rectified
+1000019815-0004_p0081_photo01,bad_crop,rotated_photo,0.783,0,16.09,0.806,rectified
+1000019815-0004_p0081_photo02,keep,rotated_photo,0.671,0,14.58,0.701,rectified
+1000019815-0004_p0081_photo03,keep,rotated_photo,0.896,0,15.62,0.954,rectified
+1000019815-0004_p0081_photo04,keep,rotated_photo,0.774,0,-11.31,0.886,rectified
+Variedades_N_1178_p0004_photo01,keep,"overlapping_photo,rotated_photo",0.571,2,-3.39,0.87,rectified
+Variedades_N_1178_p0004_photo03,keep,rotated_photo,0.798,0,-16.57,0.891,rectified

@@ -1,0 +1,15 @@
+{
+  "id": "macmaky/bnp-disentangle-lab-multimodal-benchmark",
+  "title": "bnp-disentangle-lab-multimodal-benchmark",
+  "code_file": "run_benchmark.py",
+  "language": "python",
+  "kernel_type": "script",
+  "is_private": "true",
+  "enable_gpu": "true",
+  "enable_tpu": "false",
+  "enable_internet": "true",
+  "dataset_sources": ["macmaky/bnp-disentangle-lab-benchmark"],
+  "competition_sources": [],
+  "kernel_sources": [],
+  "model_sources": []
+}

@@ -1,0 +1,9 @@
+{
+  "title": "BNP Disentangle Lab Benchmark",
+  "id": "macmaky/bnp-disentangle-lab-benchmark",
+  "licenses": [
+    {
+      "name": "apache-2.0"
+    }
+  ]
+}

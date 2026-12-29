@@ -1,0 +1,2 @@
+model,mode,Recall@5,Recall@10,nDCG@10,n_seed_photos,img_encode_s,peak_vram_mb
+DINOv2 Base,image-to-image (leave-one-out),0.2021,0.2936,0.3647,504,151.12,0.0
